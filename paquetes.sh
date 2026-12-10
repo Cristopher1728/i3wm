@@ -1,0 +1,1 @@
+pkg search xorg i3 i3status i3blocks lolcat cmatrix compton nano curl nitrogen rofi lxappearance numlockx pulseaudio pavucontrol papirus-icon-theme gtk-arc-themes htop btop xarchiver pcmanfm conky gthumb lightdm lightdm-gtk-greeter chromium librewolf libreoffice es-libreoffice sc-im gimp vlc kate okular fastfetch tilix
